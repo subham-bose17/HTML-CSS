@@ -1,0 +1,36 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.navbar{
+    background-color: crimson;
+    display: flex;
+    position: sticky;
+    top: 0px;
+    align-items: center;
+    justify-content:flex-end ;
+}
+.navbar ul li{
+   list-style: none;
+    display:inline-block; 
+    margin: 20px 10px;
+}
+.navbar ul li a{
+    text-decoration: none;
+    color: black;
+    position: relative;
+    right: 60px;
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+}
+header{
+    background-color: rgb(102, 100, 100);
+    z-index: -1;
+    height:65px;
+    width: 100%;
+    top: 0px;
+    border:1px solid black ;
+    
+}

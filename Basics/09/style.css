@@ -1,0 +1,9 @@
+.im {
+    background-image: url(https://upload.wikimedia.org/wikipedia/commons/c/c7/Mount-Everest.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    height: 93vh;
+    width: 100%;
+}

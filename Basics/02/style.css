@@ -1,0 +1,36 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+.con{
+    background-color: rgb(233, 233, 201);
+    margin-top: 0px;
+   
+}
+h1{
+    color: rgb(57, 49, 141);
+  
+}
+.box{
+    
+    padding-left: 40%;
+}
+p{
+    color: rgb(4, 4, 4);
+}
+.one{
+    background-color: rgb(189, 200, 163);
+    padding-right: 50%;
+}
+.Two{
+    background-color: rgb(83, 142, 47);
+    padding-left: 50%;
+}
+.Three{
+    background-color: rgb(54, 198, 255);
+    padding-right: 50%;
+}
+.Four{
+    background-color: rgb(176, 140, 172);
+    padding-left: 50%;
+}

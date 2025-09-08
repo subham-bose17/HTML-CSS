@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    margin: 2px;
+    border: 2px solid rgb(183, 210, 221);
+    background-color: rgb(183, 210, 221);
+    position: relative;
+    z-index: -3;
+}
+.box{
+    margin: 3rem;
+    padding: 4px;
+    height: 25rem;
+    width: 50rem;
+    border: 2px solid black;
+    border-radius: 12px;
+    position: relative;
+    left: 17rem;
+    z-index: -2;
+    
+}
+.hdn{
+    background-color: rgb(175, 180, 180);
+    height: 3rem;
+    width: 88rem;
+    left: 3.5rem;
+    position: fixed;
+    z-index: -1;
+    border: 3px solid black;
+    border-radius: 10px;
+}
+#bo2{
+    background-color: rgb(226, 233, 233);
+    height: 2rem;
+    margin-top: 5rem;
+    border-radius: 8px;
+    
+}
+#bo3{
+    background-color: rgb(96, 174, 174);
+}
+#bo4{
+    background-color: rgb(126, 209, 209);
+}
+#bo5{
+    background-color: rgb(192, 237, 237);
+}
+h2{
+    position: relative;
+    left: 39rem;
+    top: 9px;
+    color: black;
+}
+.mainh{
+    position: relative;
+    left: 22rem;
+    top: 6px;
+    font-size: large;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}
+span{
+    color: rgb(43, 123, 123);
+}
+
+.heading{
+    margin: 4px;
+    padding: 8px;
+    background-color:rgb(211, 237, 250) ;
+    border: 2px solid rgb(135, 145, 146);
+    border-radius: 4px;
+    width: 4rem;
+    position: relative;
+    left: 22rem;
+}
+.para{
+    border: 2px solid black;
+    border-radius: 8px;
+    margin: 5px;
+    padding: 10px;
+    background-color: rgb(202, 238, 226);
+    position: absolute;
+    top: 21rem;
+}
+img {
+    height: 14rem;
+    width: 27rem;
+}
+.im {
+    position: relative;
+    left: 11rem;
+    top: 1rem;
+    border: 3px solid rgb(55, 55, 56);
+    border-radius: 3px;
+    height: 14rem;
+    width: 27rem;
+}

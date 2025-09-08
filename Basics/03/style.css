@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+   width: 100%;
+   padding: 10px;
+   background-color: rgb(227, 233, 238);
+   display: flex;
+   align-items: center;
+   justify-content: space-evenly;
+   flex-wrap: wrap;
+}
+.box{
+    height: 15rem;
+    width: 15rem;
+    border: 1.5px solid rgb(181, 187, 194);
+    background-color: rgb(254, 255, 255);
+    border-radius: 5px;
+    padding: 4px;
+    overflow: scroll;
+}

@@ -1,0 +1,10 @@
+.container{
+    background-color: rgba(78, 187, 241, 0.241);
+    height: 4rem;
+    width: 10rem;
+    padding:5rem;
+}
+.box{
+    background-color: rgb(73, 112, 229);
+
+}

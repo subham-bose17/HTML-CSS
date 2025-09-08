@@ -1,0 +1,64 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    margin: 4px;
+    padding: 4px;
+    border: 4px solid black;
+}
+
+.box {
+    height: 15rem;
+    width: 80rem;
+    border: 4px solid black;
+    margin: 8px;
+    position: relative;
+    left: 93px;
+    padding: 10px;
+
+}
+
+#bo1 {
+    background-color: rgb(159, 147, 149);
+    position: fixed;
+    right: 45px;
+    color: rgb(66, 62, 64);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+#bo2 {
+    border: 2px solid white;
+    z-index: -1;
+    left: 81px;
+
+}
+
+#bo3 {
+    background-color: rgb(236, 159, 175);
+    z-index: -2;
+    left: 81px;
+}
+
+#bo4 {
+    background-color: rgb(224, 180, 190);
+    z-index: -3;
+    left: 81px;
+}
+
+#bo5 {
+    background-color: rgb(219, 198, 203);
+    z-index: -3;
+    left: 81px;
+}
+
+h1 {
+    position: relative;
+    left: 35rem;
+    top: 6.5rem;
+}
+span{
+    color:rgb(161, 69, 160) ;
+}
